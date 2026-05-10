@@ -1,0 +1,50 @@
+.controlsBox {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  width: min(900px, calc(100% - 30px));
+  background-color: #111827dd;
+  padding: 14px;
+  border: 1px solid #ffffff22;
+}
+
+.controlsBox input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.buttonsBox {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buttonsBox button {
+  padding: 10px 14px;
+  border: none;
+  background-color: #e5e7eb;
+  color: black;
+}
+
+.primaryButton {
+  background-color: #2563eb !important;
+  color: white !important;
+}
+
+.successButton {
+  background-color: #10b981 !important;
+  color: white !important;
+}
+
+.dangerButton {
+  background-color: #ef4444 !important;
+  color: white !important;
+}
+
+.buttonsBox button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

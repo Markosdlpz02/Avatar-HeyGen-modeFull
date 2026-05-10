@@ -1,0 +1,53 @@
+.configBackground {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #00000099;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.configBox {
+  width: 430px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: white;
+  color: black;
+  padding: 20px;
+  border: 1px solid #d9d9d9;
+}
+
+.configBox h2 {
+  margin-bottom: 15px;
+}
+
+.configBox label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.configBox input,
+.configBox select {
+  width: 100%;
+  padding: 8px;
+}
+
+.configBox button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+}
+
+.infoText {
+  background-color: #e8f4ff;
+  padding: 10px;
+  margin-bottom: 12px;
+}
